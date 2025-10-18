@@ -1,0 +1,39 @@
+{
+  "name": "ai-task-manager",
+  "version": "1.0.0",
+  "description": "A modern, secure task management application with AI integration capabilities built with the MERN stack",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test-server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js",
+    "test-config": "node test-server.js"
+  },
+  "keywords": ["task-management", "mern-stack", "ai", "react", "nodejs", "mongodb", "express"],
+  "author": "Adam Carthan <adam@example.com>",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.1",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^7.0.9",
+    "openai": "^6.5.0",
+    "socket.io": "^4.8.1",
+    "validator": "^13.15.15"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.4"
+  }
+}
