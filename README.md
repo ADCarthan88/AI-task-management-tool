@@ -54,15 +54,6 @@ A modern, secure, and scalable task management application built with the MERN s
    cp .env.example .env
    ```
    
-   Update `.env` with your configuration:
-   ```env
-   MONGODB_URI=mongodb://localhost:27017/ai-task-manager
-   JWT_SECRET=your-super-secure-jwt-secret-key
-   PORT=5000
-   CLIENT_URL=http://localhost:3000
-   NODE_ENV=development
-   ```
-
 4. **Start MongoDB**
    ```bash
    # Local MongoDB
